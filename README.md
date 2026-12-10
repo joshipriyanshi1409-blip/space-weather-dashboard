@@ -12,8 +12,6 @@
 
 ![Sun–Earth magnetosphere visualisation](docs/screenshots/sun-earth-hero.jpg)
 
-> **Competition submission note:** Replace **[INSERT THE OFFICIAL CHALLENGE VERTICAL]** below with the exact vertical name from the organiser's approved list before submitting. The organiser's list was not included in the repository, so the official label must not be guessed.
-
 ---
 
 ## 1. Challenge vertical and user persona
