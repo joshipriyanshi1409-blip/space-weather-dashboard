@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #010206;
+    color: #f2f7ff;
+    font-family: var(--font-sans);
+    scroll-behavior: auto;
+  }
+
+  body {
+    background-color: #010206;
+    overflow-x: hidden;
+  }
+}
+
+.sw-glass-card {
+  background: linear-gradient(165deg, rgba(8, 22, 50, 0.62) 0%, rgba(4, 10, 26, 0.72) 100%);
+  box-shadow:
+    0 8px 28px rgba(4, 12, 32, 0.48),
+    0 0 22px rgba(42, 118, 245, 0.14),
+    inset 0 1px 0 rgba(164, 210, 255, 0.18);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

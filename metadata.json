@@ -1,0 +1,6 @@
+{
+  "name": "Space Weather Dashboard",
+  "description": "Interactive scroll-controlled space weather visualization and dashboard simulating solar flares, magnetospheric impact, geomagnetic indices, and solar X-ray flux.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
