@@ -8,8 +8,6 @@ An interactive real-time space weather dashboard and educational Sun–Earth exp
 
 **SpaceWeather Hub** pairs a scroll-driven Sun–Earth magnetosphere simulation with a live space-weather monitoring console. Watch solar flares and coronal mass ejections (CMEs) interact with Earth's magnetic field, inspect real-time geomagnetic and solar wind telemetry, and explore educational tools built for students and enthusiasts.
 
-![SpaceWeather Hub Dashboard Preview](public/assets/aistudio/Animated_Space_Weather_Dashboard_Sequence_73e01ac5.gif)
-
 ## Features
 
 - **Live Space Weather Telemetry**: Aggregates real-time feeds from **NOAA SWPC** (planetary Kp index, 1-minute Kp, RTSW solar wind speed & IMF $B_t / B_z$, GOES X-ray flux, 3-day G-scale forecast, solar probabilities, and official alerts) and **NASA DONKI** (flares, CMEs, and geomagnetic storms), with optional **ISRO Aditya-L1** feed support.
@@ -50,17 +48,12 @@ An interactive real-time space weather dashboard and educational Sun–Earth exp
    npm install
    ```
 
-3. **Configure environment variables (optional)**
-   ```bash
-   cp .env.example .env
-   ```
-   > NOAA SWPC and NASA CCMC DONKI feeds work out of the box without any API keys.
-
-4. **Start the development server**
+3. **Start the development server**
    ```bash
    npm run dev
    ```
    Open [http://localhost:3000](http://localhost:3000) in your browser.
+   > NOAA SWPC and NASA CCMC DONKI feeds work out of the box without any API keys.
 
 ### Scripts
 
@@ -98,8 +91,6 @@ npx vercel --prod
 ├── docs/
 │   └── screenshots/
 │       └── sun-earth-hero.jpg    # Hero screenshot for README
-├── public/
-│   └── assets/aistudio/          # Preview assets
 ├── src/
 │   ├── components/               # Dashboard, charts, canvas, classroom & alert UI
 │   ├── data/                     # Glossary, quiz bank, baseline space-weather data
@@ -107,6 +98,5 @@ npx vercel --prod
 │   │   └── spaceWeatherService.ts # Shared NOAA/NASA/ISRO feed fetcher & cache
 │   └── utils/                    # Feed parsers, timeline math, tests
 ├── server.ts                     # Local Express + Vite server
-├── vercel.json                   # Vercel build & SPA rewrite configuration
-└── .env.example                  # Optional environment variable template
+└── vercel.json                   # Vercel build & SPA rewrite configuration
 ```
